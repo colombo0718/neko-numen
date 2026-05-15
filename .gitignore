@@ -1,0 +1,26 @@
+# env / secrets — 絕不可進 git
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# 訓練輸出 / 模型權重（不該進 git）
+output/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
